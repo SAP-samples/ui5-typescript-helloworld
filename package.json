@@ -33,7 +33,7 @@
     "eslint": "10.16.0",
     "globals": "17.15.0",
     "lockfile-lint": "5.1.1",
-    "typescript": "6.0.3",
+    "typescript": "7.0.2",
     "typescript-eslint": "8.75.0",
     "ui5-middleware-livereload": "3.4.0",
     "ui5-middleware-simpleproxy": "3.9.0",
