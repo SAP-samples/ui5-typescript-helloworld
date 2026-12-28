@@ -30,14 +30,14 @@
     "@ui5/cli": "4.1.0",
     "@ui5/linter": "1.23.10",
     "babel-plugin-istanbul": "8.0.0",
-    "eslint": "10.16.0",
+    "eslint": "10.17.0",
     "globals": "17.15.0",
     "lockfile-lint": "5.1.1",
     "typescript": "6.0.3",
-    "typescript-eslint": "8.75.0",
+    "typescript-eslint": "8.76.0",
     "ui5-middleware-livereload": "3.4.0",
     "ui5-middleware-simpleproxy": "3.9.0",
-    "ui5-test-runner": "5.13.1",
-    "ui5-tooling-transpile": "3.14.1"
+    "ui5-test-runner": "5.14.3",
+    "ui5-tooling-transpile": "3.14.2"
   }
 }
